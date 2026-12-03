@@ -8,3 +8,5 @@ dataset_raw/
 my_labels/
 cam_dataset/
 cls_dataset/
+shapes_dataset/
+runs/
