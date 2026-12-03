@@ -1,0 +1,10 @@
+강의교안/
+
+# 코드로 저장된 사진들(특히 내 얼굴이 나와서 빼버림)
+plan_shots/
+auto_pick/
+auto_raw/
+dataset_raw/
+my_labels/
+cam_dataset/
+cls_dataset/

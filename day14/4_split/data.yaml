@@ -1,0 +1,8 @@
+path: C:\Users\Admin\Desktop\workspace\module3_DeepLearning\day14\4_split
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: bolt
+  1: nut
+  2: washer
